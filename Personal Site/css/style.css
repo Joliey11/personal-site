@@ -1,0 +1,48 @@
+/*for tag*/
+body {
+    background-color:grey;
+  }
+ hr{
+    border-style: none;
+    border-top-style: dotted;
+    border-color: yellow;
+    border-width: 5px;
+    height: 1px;
+    width: 5%;
+  }
+h3{
+    color: gold;
+    font-style: italic;
+     }
+ h1{
+    color: gold;
+    font-style: italic;
+     }
+ img{
+    border-radius: 10px 100px / 120px;
+    float: inline-start;
+    filter: contrast(200%);
+     }
+
+  /*for class hover*/
+  .Jitech:hover{
+    text-decoration-color: black;
+    }
+.submit:hover{
+     background-color: dimgray;
+    }
+ .name:hover{
+     background-color: cornsilk;
+   }
+.email:hover{
+     background-color: cornsilk;
+   }
+.message:hover{
+    background-color: cornsilk;
+   }
+
+/* for class submit*/
+.submit{
+  font-style: oblique;
+} 
+ 
